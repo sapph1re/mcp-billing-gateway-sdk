@@ -3,6 +3,8 @@
 
 [![Glama MCP Server](https://glama.ai/mcp/servers/sapph1re/mcp-billing-gateway-sdk/badge)](https://glama.ai/mcp/servers/sapph1re/mcp-billing-gateway-sdk)
 [![MCP.Directory](https://img.shields.io/badge/MCP.Directory-listed-blue)](https://mcp.directory/servers?q=mcp-billing-gateway)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-sapph1re-mcp-billing-gateway-sdk-3ec0b667/badge.svg)](https://www.tensorblock.co/mcp/servers/github-sapph1re-mcp-billing-gateway-sdk-3ec0b667)
+
 
 Add **Stripe subscriptions**, **per-call credits**, and **x402 crypto payments** to any MCP server — without writing billing code.
 
